@@ -1,0 +1,19 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name = "PORCHLIGHT"
+id_prefix = "FM-1_8973"
+usb_manufacturer = "Porchlight"
+usb_product = "Porchlight FM-1"
+ram_layout = "packed"
+o2 = ["engine.c"]
+words = "words.tsv"
+ble = false
+companion = false
+licence = "MIT"
+author = "Porchlight"
+tags = ["groovebox", "sequencer", "sampler"]
+tagline = "Porchlight 0.6.3 Lab — Midwest emo for eight tracks"
+description = "Two guitars, bass, drums, trumpet, brushes, vibraphone and strings. Play a whole arrangement or drop in one of 64 live phrases in 16 styles."
+repo = "https://porchlight-fm1.manuilov.chatgpt.site/"
+screenshot = "panel.png"
+install = "https://github.com/jvitkauskas/m-flasher"
+font_trim = true

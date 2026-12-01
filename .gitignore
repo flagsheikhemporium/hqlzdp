@@ -1,0 +1,6 @@
+binaries/
+porch-deps/
+render
+*.f32
+*.wav
+*.wasm

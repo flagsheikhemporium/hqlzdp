@@ -1,0 +1,25 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+firmware/build/
+reports/
+rollback/
+dist/
+*.fwsc
+*.bin
+*.raw
+*.rgb565
+*.elf
+*.o
+*.log
+*.f32
+*.wav
+*.flac
+*.mp4
+*.zip
+*.bak
+*.dump
+*.key
+*.pem
+.env
+.env.*
+__pycache__/
+.DS_Store

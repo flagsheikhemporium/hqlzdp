@@ -1,0 +1,14 @@
+{
+  "displayname": "Porchlight",
+  "author": "Andrew Manuilov",
+  "what": "A Midwest emo groovebox for the M-VAVE FM-1, inspired by bands of the genre. Two guitars, bass, drums, trumpet and more. Explore 16 presets, 64 arrangements and 256 variation settings for the band or each track. Edit parts and effects or write your own melodies.",
+  "kinds": [
+    "groove"
+  ],
+  "play": "https://porchlight.manuilov.com/",
+  "video": "https://porchlight.manuilov.com/watch/porchlight-demo.mp4",
+  "cheat": "https://raw.githubusercontent.com/andreashxc/porchlight/main/docs/Porchlight-en.pdf",
+  "image": "docs/card.png",
+  "sounds": "CC0: Karoryfer Samples (Black and Green Guitars, Growlybass, Swirly Drums), Versilian Studios and Karoryfer Samples (Virtuosity Drums), Versilian Studios (VSCO 2 CE trumpet and strings, VCSL vibraphone). See source/CREDITS.md",
+  "verify": "hub-9339adbc"
+}

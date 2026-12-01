@@ -1,0 +1,14 @@
+set -eu
+mkdir -p binaries
+d="$PWD/binaries"
+cd source
+export ASAN_OPTIONS=detect_leaks=0
+for t in lanes lanes_panel cuts cuts_panel codec strings hand isolation urbana_lab urbana_panel; do
+  set -- "tests/$t.c"
+  case "$t" in *_panel) set -- "$@" firmware/engine.c;; esac
+  echo $t
+  cc -O1 -std=c11 -no-pie -fsanitize=address,undefined -fno-sanitize-recover=all "$@" -lm -o "$d/$t"
+  "$d/$t"
+done
+cc -std=c11 -O2 -ffp-contract=off tests/timing.c -lm -o "$d/timing"
+"$d/timing"

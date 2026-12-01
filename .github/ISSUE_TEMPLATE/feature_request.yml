@@ -1,0 +1,21 @@
+name: Suggest an improvement
+description: Tell us what would make Porchlight better to play or use.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do?
+      description: A concrete example from playing or making a song helps.
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What happens today?
+      description: Which preset, control or workflow is involved? Optional.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change?
+      description: Describe the sound, behavior or interface you have in mind. Optional.
